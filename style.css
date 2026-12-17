@@ -1,0 +1,103 @@
+body {
+  margin: 0;
+  background: #fff;
+  color: #191b18;
+  font: 1rem/1.5 system-ui, sans-serif;
+}
+
+main {
+  max-width: 70rem;
+  margin: auto;
+  padding: clamp(2rem, 6vw, 5rem) 5%;
+}
+
+h1, h2, p {
+  margin: 0;
+}
+
+h1 {
+  font-size: clamp(2.25rem, 4vw, 3.25rem);
+  line-height: 1.1;
+  letter-spacing: -0.04em;
+}
+
+p {
+  margin-top: 0.5rem;
+  color: #484b46;
+  text-wrap: balance;
+}
+
+header p {
+  font-size: 1.125rem;
+}
+
+.gallery {
+  display: grid;
+  gap: 2.5rem 1.5rem;
+  margin-top: clamp(2rem, 4vw, 3rem);
+}
+
+@media (min-width: 36rem) {
+  .gallery {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 73rem) {
+  .gallery {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.thumbnail {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 6 / 5;
+  background: #f1f2ee;
+  color: #686b64;
+  font-size: 6rem;
+  font-weight: 500;
+  line-height: 1;
+}
+
+.thumbnail svg {
+  width: 68%;
+  color: #191b18;
+}
+
+.badge {
+  display: inline-block;
+  margin-top: 1.25rem;
+  padding: 0.25rem 0.5rem;
+  background: #edeeeb;
+  color: #4a4d47;
+  font-size: 0.75rem;
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: 0.05em;
+}
+
+.live {
+  background: #d9f4e2;
+  color: #115e36;
+}
+
+h2 {
+  margin-top: 0.625rem;
+  font-size: 1.25rem;
+  letter-spacing: -0.025em;
+  line-height: 1.25;
+}
+
+a {
+  display: inline-block;
+  margin-top: 0.5rem;
+  padding-block: 0.625rem;
+  color: inherit;
+  font-weight: 650;
+  text-underline-offset: 0.2em;
+}
+
+a:hover, a:focus-visible {
+  text-decoration-thickness: 2px;
+}
